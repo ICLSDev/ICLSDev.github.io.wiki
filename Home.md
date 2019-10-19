@@ -7,9 +7,9 @@
 * semester_start: `First date of class`
 * semester_end: `Last date of class` 
 
-2. Update classes.md for class information
+2. Create a new class info markdown in `_post` folder, name it as 'year'-'season'-classes.md
 
-3. New post of registration information
+3. New post of registration information, include the class info using `{% include_relative _posts/'year'-'season'-classes.md %}`
 
 
 
