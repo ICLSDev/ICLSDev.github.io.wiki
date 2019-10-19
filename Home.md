@@ -7,7 +7,9 @@
 * semester_start: `First date of class`
 * semester_end: `Last date of class` 
 
-2. Edit homepage
+2. Update classes.md for class information
+
+3. New post of registration information
 
 
 
